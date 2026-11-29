@@ -101,14 +101,15 @@
     "solo-meilleurs-gilets-securite-peche-du-bord-B08HH7YV2N",
     "solo-meilleurs-gilets-securite-peche-du-bord-B08NCS2Y6K",
     "solo-meilleurs-leurres-appats-peche-du-bord-B01JK7PS6E",
-    "solo-meilleurs-leurres-appats-peche-du-bord-B0D5CYWK59"
+    "solo-meilleurs-leurres-appats-peche-du-bord-B0D5CYWK59",
+    "solo-meilleurs-leurres-appats-peche-du-bord-B0D83X2GYS"
   ],
-  "lastRunAt": "2026-11-28T19:38:03.784Z",
+  "lastRunAt": "2026-11-29T00:12:24.522Z",
   "dailyCounts": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "comparatif": 0,
     "audible": 0,
-    "solo": 2
+    "solo": 1
   },
-  "soloIndex": 77
+  "soloIndex": 78
 }
