@@ -112,14 +112,15 @@
     "solo-meilleurs-leurres-durs-brochet-perche-B000B60A8K",
     "solo-meilleurs-leurres-souples-carnassier-B081ZVMGR6",
     "solo-meilleurs-leurres-souples-carnassier-B00B4RXXSO",
-    "solo-meilleurs-leurres-souples-carnassier-B0CQRFMV26"
+    "solo-meilleurs-leurres-souples-carnassier-B0CQRFMV26",
+    "solo-meilleurs-leurres-souples-carnassier-B0BGRD3PS1"
   ],
-  "lastRunAt": "2026-12-02T10:15:56.543Z",
+  "lastRunAt": "2026-12-02T15:25:38.506Z",
   "dailyCounts": {
     "date": "2026-12-02",
     "comparatif": 0,
     "audible": 0,
-    "solo": 2
+    "solo": 3
   },
-  "soloIndex": 88
+  "soloIndex": 89
 }
