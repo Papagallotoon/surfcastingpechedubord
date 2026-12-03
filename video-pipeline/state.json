@@ -115,14 +115,15 @@
     "solo-meilleurs-leurres-souples-carnassier-B0CQRFMV26",
     "solo-meilleurs-leurres-souples-carnassier-B0BGRD3PS1",
     "solo-meilleurs-leurres-souples-carnassier-B0BK5X93G3",
-    "solo-meilleurs-moulinets-spinning-carnassier-B09DGV65TT"
+    "solo-meilleurs-moulinets-spinning-carnassier-B09DGV65TT",
+    "solo-meilleurs-moulinets-spinning-carnassier-B0CLH28GVX"
   ],
-  "lastRunAt": "2026-12-03T10:25:22.707Z",
+  "lastRunAt": "2026-12-03T14:36:18.452Z",
   "dailyCounts": {
     "date": "2026-12-03",
     "comparatif": 0,
     "audible": 0,
-    "solo": 2
+    "solo": 3
   },
-  "soloIndex": 91
+  "soloIndex": 92
 }
