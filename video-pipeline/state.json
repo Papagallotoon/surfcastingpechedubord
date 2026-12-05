@@ -122,14 +122,15 @@
     "solo-meilleurs-moulinets-spinning-carnassier-B0FGYPCHPT",
     "solo-meilleurs-moulinets-surfcasting-B08N64912R",
     "solo-meilleurs-moulinets-surfcasting-B08MNZGVVW",
-    "solo-meilleurs-moulinets-surfcasting-B0DJMBQ3L4"
+    "solo-meilleurs-moulinets-surfcasting-B0DJMBQ3L4",
+    "solo-meilleurs-moulinets-surfcasting-B0GPY4VG5R"
   ],
-  "lastRunAt": "2026-12-05T14:10:53.081Z",
+  "lastRunAt": "2026-12-05T17:21:07.953Z",
   "dailyCounts": {
     "date": "2026-12-05",
     "comparatif": 0,
     "audible": 0,
-    "solo": 2
+    "solo": 3
   },
-  "soloIndex": 98
+  "soloIndex": 99
 }
