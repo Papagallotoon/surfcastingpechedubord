@@ -126,14 +126,15 @@
     "solo-meilleurs-moulinets-surfcasting-B0GPY4VG5R",
     "solo-meilleurs-moulinets-surfcasting-B01CPP0R96",
     "solo-meilleurs-sacs-transport-peche-du-bord-B0DRFBLL92",
-    "solo-meilleurs-sacs-transport-peche-du-bord-B0DWSTWV7D"
+    "solo-meilleurs-sacs-transport-peche-du-bord-B0DWSTWV7D",
+    "solo-meilleurs-sacs-transport-peche-du-bord-B0GGRFH5MV"
   ],
-  "lastRunAt": "2026-12-06T19:56:41.892Z",
+  "lastRunAt": "2026-12-07T00:52:33.821Z",
   "dailyCounts": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "comparatif": 0,
     "audible": 0,
-    "solo": 2
+    "solo": 1
   },
-  "soloIndex": 102
+  "soloIndex": 103
 }
