@@ -129,14 +129,15 @@
     "solo-meilleurs-sacs-transport-peche-du-bord-B0DWSTWV7D",
     "solo-meilleurs-sacs-transport-peche-du-bord-B0GGRFH5MV",
     "solo-meilleurs-sacs-transport-peche-du-bord-B0FGHKBKTQ",
-    "solo-meilleurs-sacs-transport-peche-du-bord-B09KHFHQXV"
+    "solo-meilleurs-sacs-transport-peche-du-bord-B09KHFHQXV",
+    "solo-meilleurs-sieges-chaises-peche-du-bord-B083S1XJDJ"
   ],
-  "lastRunAt": "2026-12-07T22:22:08.000Z",
+  "lastRunAt": "2026-12-08T01:24:58.499Z",
   "dailyCounts": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "comparatif": 0,
     "audible": 0,
-    "solo": 3
+    "solo": 1
   },
-  "soloIndex": 105
+  "soloIndex": 106
 }
