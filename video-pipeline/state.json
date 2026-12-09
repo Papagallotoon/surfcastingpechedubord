@@ -133,14 +133,15 @@
     "solo-meilleurs-sieges-chaises-peche-du-bord-B083S1XJDJ",
     "solo-meilleurs-sieges-chaises-peche-du-bord-B0DFH6FDP6",
     "solo-meilleurs-sieges-chaises-peche-du-bord-B07NT77GT8",
-    "solo-meilleurs-sieges-chaises-peche-du-bord-B0CCXQ17VQ"
+    "solo-meilleurs-sieges-chaises-peche-du-bord-B0CCXQ17VQ",
+    "solo-meilleurs-sieges-chaises-peche-du-bord-B0D6YDDGDL"
   ],
-  "lastRunAt": "2026-12-08T20:39:17.821Z",
+  "lastRunAt": "2026-12-09T01:25:35.663Z",
   "dailyCounts": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "comparatif": 0,
     "audible": 0,
-    "solo": 4
+    "solo": 1
   },
-  "soloIndex": 109
+  "soloIndex": 110
 }
