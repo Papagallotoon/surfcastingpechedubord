@@ -136,14 +136,15 @@
     "solo-meilleurs-sieges-chaises-peche-du-bord-B0CCXQ17VQ",
     "solo-meilleurs-sieges-chaises-peche-du-bord-B0D6YDDGDL",
     "solo-meilleurs-waders-cuissardes-peche-du-bord-B0F43GCZR9",
-    "solo-meilleurs-waders-cuissardes-peche-du-bord-B0DRK1R3G6"
+    "solo-meilleurs-waders-cuissardes-peche-du-bord-B0DRK1R3G6",
+    "solo-meilleurs-waders-cuissardes-peche-du-bord-B0DQW1Z32Y"
   ],
-  "lastRunAt": "2026-12-09T23:34:41.660Z",
+  "lastRunAt": "2026-12-10T05:54:26.193Z",
   "dailyCounts": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "comparatif": 0,
     "audible": 0,
-    "solo": 3
+    "solo": 1
   },
-  "soloIndex": 112
+  "soloIndex": 113
 }
