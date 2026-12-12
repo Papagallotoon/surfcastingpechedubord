@@ -10,7 +10,6 @@
     "top-livres-magazines-histoire-peche",
     "meilleurs-gilets-securite-peche-du-bord",
     "meilleurs-sacs-transport-peche-du-bord",
-    "solo-accessoires-indispensables-surfcasting-B0B6CSQPLH",
     "solo-accessoires-indispensables-surfcasting-B0DSFV3NDJ",
     "solo-accessoires-indispensables-surfcasting-B0G397T9P2",
     "solo-accessoires-indispensables-surfcasting-B0CBPHGWJ2",
@@ -144,14 +143,15 @@
     "solo-montages-terminal-tackle-surfcasting-B0BTPJ8L8M",
     "solo-montages-terminal-tackle-surfcasting-B0GSV93GHG",
     "solo-montages-terminal-tackle-surfcasting-B0DS68433W",
-    "solo-montages-terminal-tackle-surfcasting-B0FYPPF9W3"
+    "solo-montages-terminal-tackle-surfcasting-B0FYPPF9W3",
+    "solo-accessoires-indispensables-surfcasting-B0B6CSQPLH"
   ],
-  "lastRunAt": "2026-12-12T05:15:27.260Z",
+  "lastRunAt": "2026-12-12T10:01:04.552Z",
   "dailyCounts": {
     "date": "2026-12-12",
     "comparatif": 0,
     "audible": 0,
-    "solo": 2
+    "solo": 3
   },
-  "soloIndex": 120
+  "soloIndex": 121
 }
