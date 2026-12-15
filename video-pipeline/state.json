@@ -25,7 +25,6 @@
     "meilleurs-leurres-souples-carnassier",
     "meilleurs-moulinets-spinning-carnassier",
     "meilleurs-sieges-chaises-peche-du-bord",
-    "solo-meilleures-cannes-spinning-carnassier-B0BDMT1N57",
     "solo-meilleures-cannes-spinning-carnassier-B004O6LQ1S",
     "solo-meilleures-cannes-spinning-carnassier-B0CSDSG7M3",
     "solo-meilleures-cannes-spinning-carnassier-B0D95NW6FF",
@@ -144,14 +143,15 @@
     "solo-meilleures-boites-rangement-peche-du-bord-B000B6EM3E",
     "solo-meilleures-boites-rangement-peche-du-bord-B09B2C45KN",
     "solo-meilleures-boites-rangement-peche-du-bord-B00OY9JSWO",
-    "solo-meilleures-cannes-spinning-carnassier-B0846P14C5"
+    "solo-meilleures-cannes-spinning-carnassier-B0846P14C5",
+    "solo-meilleures-cannes-spinning-carnassier-B0BDMT1N57"
   ],
-  "lastRunAt": "2026-12-15T05:24:22.150Z",
+  "lastRunAt": "2026-12-15T09:35:04.159Z",
   "dailyCounts": {
     "date": "2026-12-15",
     "comparatif": 0,
     "audible": 0,
-    "solo": 1
+    "solo": 2
   },
-  "soloIndex": 131
+  "soloIndex": 132
 }
