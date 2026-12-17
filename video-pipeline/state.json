@@ -25,7 +25,6 @@
     "meilleurs-leurres-souples-carnassier",
     "meilleurs-moulinets-spinning-carnassier",
     "meilleurs-sieges-chaises-peche-du-bord",
-    "solo-meilleures-cannes-surfcasting-B0H4ZN9NTC",
     "solo-meilleures-cuilleres-leurres-truite-B07TRXFY51",
     "solo-meilleures-cuilleres-leurres-truite-B001NXCC4K",
     "solo-meilleures-cuilleres-leurres-truite-B0BJVC9WZZ",
@@ -144,14 +143,15 @@
     "solo-meilleures-cannes-surfcasting-B0CCDQKQJH",
     "solo-meilleures-cannes-surfcasting-B07Z1R63Y1",
     "solo-meilleures-cannes-surfcasting-B09TTPSLZN",
-    "solo-meilleures-cannes-surfcasting-B0FG79GMQP"
+    "solo-meilleures-cannes-surfcasting-B0FG79GMQP",
+    "solo-meilleures-cannes-surfcasting-B0H4ZN9NTC"
   ],
-  "lastRunAt": "2026-12-16T22:45:14.643Z",
+  "lastRunAt": "2026-12-17T11:34:16.290Z",
   "dailyCounts": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "comparatif": 0,
     "audible": 0,
-    "solo": 6
+    "solo": 1
   },
-  "soloIndex": 139
+  "soloIndex": 140
 }
