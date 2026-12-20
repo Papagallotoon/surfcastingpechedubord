@@ -25,7 +25,6 @@
     "meilleurs-leurres-souples-carnassier",
     "meilleurs-moulinets-spinning-carnassier",
     "meilleurs-sieges-chaises-peche-du-bord",
-    "solo-meilleures-epuisettes-peche-B07H2KX422",
     "solo-meilleures-glacieres-peche-du-bord-B0FQVFXNDL",
     "solo-meilleures-glacieres-peche-du-bord-B0G6M92134",
     "solo-meilleures-glacieres-peche-du-bord-B01AJE3QPC",
@@ -144,14 +143,15 @@
     "solo-meilleures-epuisettes-peche-B0CXXNFW52",
     "solo-meilleures-epuisettes-peche-B07DHR154C",
     "solo-meilleures-epuisettes-peche-B071XMJJ93",
-    "solo-meilleures-epuisettes-peche-B018D6HW8U"
+    "solo-meilleures-epuisettes-peche-B018D6HW8U",
+    "solo-meilleures-epuisettes-peche-B07H2KX422"
   ],
-  "lastRunAt": "2026-12-20T10:43:15.324Z",
+  "lastRunAt": "2026-12-20T14:42:53.871Z",
   "dailyCounts": {
     "date": "2026-12-20",
     "comparatif": 0,
     "audible": 0,
-    "solo": 1
+    "solo": 2
   },
-  "soloIndex": 149
+  "soloIndex": 150
 }
