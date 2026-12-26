@@ -25,7 +25,6 @@
     "meilleurs-leurres-souples-carnassier",
     "meilleurs-moulinets-spinning-carnassier",
     "meilleurs-sieges-chaises-peche-du-bord",
-    "solo-meilleures-pinces-outils-peche-B01A140D56",
     "solo-meilleures-pinces-outils-peche-B012FGME00",
     "solo-meilleures-tresses-carnassier-B0C1GCF6SZ",
     "solo-meilleures-tresses-carnassier-B0D1XYXM7X",
@@ -144,14 +143,15 @@
     "solo-meilleures-lunettes-polarisantes-peche-B07PW3NYXG",
     "solo-meilleures-pinces-outils-peche-B09F5T333P",
     "solo-meilleures-pinces-outils-peche-B071FZVVJG",
-    "solo-meilleures-pinces-outils-peche-B081N7DZ5Y"
+    "solo-meilleures-pinces-outils-peche-B081N7DZ5Y",
+    "solo-meilleures-pinces-outils-peche-B01A140D56"
   ],
-  "lastRunAt": "2026-12-26T15:01:27.534Z",
+  "lastRunAt": "2026-12-26T19:35:46.234Z",
   "dailyCounts": {
     "date": "2026-12-26",
     "comparatif": 0,
     "audible": 0,
-    "solo": 2
+    "solo": 3
   },
-  "soloIndex": 168
+  "soloIndex": 169
 }
