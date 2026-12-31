@@ -25,7 +25,6 @@
     "meilleurs-leurres-souples-carnassier",
     "meilleurs-moulinets-spinning-carnassier",
     "meilleurs-sieges-chaises-peche-du-bord",
-    "solo-meilleurs-combos-cannes-telescopiques-voyage-B07X9X7BBL",
     "solo-meilleurs-combos-cannes-telescopiques-voyage-B07L4JCR8Z",
     "solo-meilleurs-combos-cannes-telescopiques-voyage-B01M7VD3IB",
     "solo-meilleurs-combos-cannes-telescopiques-voyage-B000MQTJW2",
@@ -144,14 +143,15 @@
     "solo-meilleures-tresses-fils-surfcasting-B0CLKMJH3Z",
     "solo-meilleures-tresses-fils-surfcasting-B09MB4ZVYP",
     "solo-meilleures-tresses-fils-surfcasting-B016AOBSYQ",
-    "solo-meilleurs-combos-cannes-telescopiques-voyage-B07XW3FWFF"
+    "solo-meilleurs-combos-cannes-telescopiques-voyage-B07XW3FWFF",
+    "solo-meilleurs-combos-cannes-telescopiques-voyage-B07X9X7BBL"
   ],
-  "lastRunAt": "2026-12-30T21:36:35.313Z",
+  "lastRunAt": "2026-12-31T12:58:03.588Z",
   "dailyCounts": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "comparatif": 0,
     "audible": 0,
-    "solo": 3
+    "solo": 1
   },
-  "soloIndex": 181
+  "soloIndex": 182
 }
